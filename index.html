@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>devChallenges.io | Minimal Blog Card</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body{
+        
+        height: 100vh;
+      }
+      .big{
+        display: flex;
+        gap: 50px;
+      }
+
+      .min-container{
+        height: 500px;
+        width: 430px;
+        margin: 100px;
+        padding: 16px;
+        box-shadow: 8px 8px 20px 0px rgba(85, 85, 85, 0.08);
+        border-radius: 25px;
+        
+
+
+
+      }
+      .image{
+        height: 200px;
+        width: 400px;
+      }
+      .title{
+        color: violet;
+        background-color: white;
+        width:400px;
+        height: 25px;
+        margin-top: 25px;
+        
+      }
+       .embrace{
+        background-color: white;
+        width:400px;
+        height: 25px;
+        margin-top: 25px;
+      }
+      .content{
+        background-color: white;
+        width:400px;
+        height: 60px;
+        margin-top: 25px;
+      }
+      .Annie{ 
+        background-color: white;
+        width:400px;
+        height: 25px;
+        margin-top: 25px;
+      }
+      @media (max-width: 920px){
+        .big{
+          flex-direction: column;
+        }
+        .container{
+          width: 95%;
+          margin: 10px;
+          padding: 15px;
+        }
+        .min-container{
+          width: 80%;
+          margin: 10px;
+          padding: 15px;
+          background-size: contain;
+        
+
+        }
+        
+        .title{
+          font-size: 1.2rem;
+          background-color: rgb(230, 203, 230);
+          border-radius: 25px;
+          color: rgb(160, 25, 175);
+          height: 50px;
+          width: 100px;
+          padding: 15px;
+        
+        }
+
+        
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <div class="big">
+  
+    <div class="min-container">
+      <img  class="image" src="resources/Cactus.jpg" alt="">
+      <p class="title">Design</p>
+      <p class="embrace">Embracing Minimalism</p>
+      <p class="content">From minimalist sculptures to minimalist <br>paintings, this blog will inspire you to 
+        appreciate the beauty
+      </p>
+      <br><hr>
+      <p class="Annie">Annie Spratt</p>
+
+    
+
+    </div>
+
+   </div>
+   
+  </body>
+</html>
